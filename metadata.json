@@ -1,0 +1,6 @@
+{
+  "name": "VISIOMARK",
+  "description": "Website institucional premium com catálogo de serviços, produtos e simulador de orçamentos para a VISIOMARK LDA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
